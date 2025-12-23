@@ -47,7 +47,7 @@ export const DriverLayout = ({ children }: DriverLayoutProps) => {
           </div>
 
           {/* Desktop Nav */}
-          <nav className="hidden lg:flex items-center gap-1">
+          {/* <nav className="hidden lg:flex items-center gap-1">
             {navItems.map((item) => {
               const isActive = location.pathname === item.path;
               return (
@@ -65,15 +65,15 @@ export const DriverLayout = ({ children }: DriverLayoutProps) => {
                 </Link>
               );
             })}
-          </nav>
+          </nav> */}
 
           {/* Mobile Menu Button */}
-          <button
+          {/* <button
             onClick={() => setIsMenuOpen(!isMenuOpen)}
             className="lg:hidden p-2 rounded-lg hover:bg-muted"
           >
             {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-          </button>
+          </button> */}
         </div>
 
         {/* Mobile Nav */}

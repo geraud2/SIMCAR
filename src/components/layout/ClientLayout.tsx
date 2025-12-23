@@ -31,7 +31,7 @@ export const ClientLayout = ({ children }: ClientLayoutProps) => {
           </Link>
 
           {/* Desktop Nav */}
-          <nav className="hidden md:flex items-center gap-1">
+          {/* <nav className="hidden md:flex items-center gap-1">
             {navItems.map((item) => {
               const isActive = location.pathname === item.path;
               return (
@@ -49,15 +49,15 @@ export const ClientLayout = ({ children }: ClientLayoutProps) => {
                 </Link>
               );
             })}
-          </nav>
+          </nav> */}
 
           {/* Mobile Menu Button */}
-          <button
+          {/* <button
             onClick={() => setIsMenuOpen(!isMenuOpen)}
             className="md:hidden p-2 rounded-lg hover:bg-muted"
-          >
-            {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-          </button>
+          > */}
+            {/* {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+          </button> */}
         </div>
 
         {/* Mobile Nav */}
